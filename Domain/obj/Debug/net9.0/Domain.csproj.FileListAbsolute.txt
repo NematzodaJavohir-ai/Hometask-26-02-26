@@ -1,0 +1,11 @@
+C:\Users\j7\OneDrive\Desktop\C#\ADO.NET\ConsoleApp-4\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\Users\j7\OneDrive\Desktop\C#\ADO.NET\ConsoleApp-4\Domain\bin\Debug\net9.0\Domain.dll
+C:\Users\j7\OneDrive\Desktop\C#\ADO.NET\ConsoleApp-4\Domain\bin\Debug\net9.0\Domain.pdb
+C:\Users\j7\OneDrive\Desktop\C#\ADO.NET\ConsoleApp-4\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\j7\OneDrive\Desktop\C#\ADO.NET\ConsoleApp-4\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\Users\j7\OneDrive\Desktop\C#\ADO.NET\ConsoleApp-4\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\Users\j7\OneDrive\Desktop\C#\ADO.NET\ConsoleApp-4\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\Users\j7\OneDrive\Desktop\C#\ADO.NET\ConsoleApp-4\Domain\obj\Debug\net9.0\Domain.dll
+C:\Users\j7\OneDrive\Desktop\C#\ADO.NET\ConsoleApp-4\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\Users\j7\OneDrive\Desktop\C#\ADO.NET\ConsoleApp-4\Domain\obj\Debug\net9.0\Domain.pdb
+C:\Users\j7\OneDrive\Desktop\C#\ADO.NET\ConsoleApp-4\Domain\obj\Debug\net9.0\ref\Domain.dll
